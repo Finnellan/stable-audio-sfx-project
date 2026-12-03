@@ -8,7 +8,7 @@ model = StableAudioModel.from_pretrained("small-sfx")
 print("Generating audio...")
 
 audio = model.generate(
-    prompt="metal robot footsteps",
+    prompt="",
     duration=5,
 )
 
@@ -23,9 +23,9 @@ audio = audio.transpose(1, 0)
 print("Saving audio...")
 
 sf.write(
-    "metal_robot_footsteps.wav",
+    ".wav",
     audio,
     48000
 )
 
-print("Saved metal_robot_footsteps.wav")
+print("Saved .wav")
