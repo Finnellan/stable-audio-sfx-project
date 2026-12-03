@@ -3,13 +3,11 @@ Stable Audio 3 Small-SFX — Object Scale & Physical Properties Evaluation
 This repository contains the generation script, prompt logs, and audio outputs for an evaluation of Stable Audio 3 Small-SFX (`stabilityai/stable-audio-3-small-sfx`) focused on generating sound effects that communicate object size, weight, and physical properties for game sound design.
 
 Repository Structure
-stable-audio-sfx-project/
-├── src/
-│   └── generate_sound.py   # Text-to-audio generation script
-├── outputs/                # Generated raw .wav clips (and processed examples)
-├── prompts/                # Logged text prompts corresponding to generated files
-├── stable-audio-3/         # Cloned Stable Audio 3 model repository
-└── README.md               # Project overview and usage instructions
+- `src/generate_sound.py` - Text-to-audio generation script
+- `outputs/` - Generated raw .wav clips (and processed examples)
+- `prompts/` - Logged text prompts corresponding to generated files
+- `stable-audio-3/` - Cloned Stable Audio 3 model repository
+- `README.md` - Project overview and usage instructions
 
 (Note: Local virtual environment files `.venv/` and downloaded Hugging Face model weights are excluded from the archive to keep file size manageable.)
 
